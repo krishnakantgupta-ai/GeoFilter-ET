@@ -1,0 +1,14 @@
+{
+  "title": "GeoFilter-ET: acquisition-geometry-aware analysis and filtering of cryo-electron tomograms",
+  "upload_type": "software",
+  "description": "GeoFilter-ET maps the Fourier support of a single-axis cryo-ET tilt series from its tilt angles, resolves FSC by support class (exposing where half-set FSC overstates fidelity of WBP tomograms) and provides geometry-calibrated Wiener deconvolution. Version 2.0.0 accompanies the manuscript by E. Elumalai and K.K. Gupta submitted to Ultramicroscopy, and includes the simulation benchmark, real-data pipeline and template-matching scores.",
+  "creators": [
+    {"name": "Elumalai, Elakkiya", "affiliation": "National Centre for Cell Science (NCCS), Pune, India"},
+    {"name": "Gupta, Krishna Kant", "affiliation": "Rajiv Gandhi Institute of Information Technology and Biotechnology, Bharati Vidyapeeth University, Pune, India", "orcid": "0000-0002-4703-6452"}
+  ],
+  "license": "MIT",
+  "keywords": ["cryo-electron tomography", "weighted back-projection", "missing wedge", "Fourier shell correlation", "Wiener deconvolution", "template matching"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/krishnakantgupta-ai/GeoFilter-ET", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

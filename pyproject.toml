@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geofilter-et"
+version = "2.0.0"
+description = "Acquisition-geometry-aware analysis and filtering of cryo-electron tomograms"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Elakkiya Elumalai"}, {name = "Krishna Kant Gupta"}]
+dependencies = ["numpy>=1.22", "scipy>=1.8", "mrcfile>=1.4"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.5", "pandas>=1.4"]
+test = ["pytest>=7"]
+
+[project.scripts]
+geofilter-et = "geofilter_et.cli:main"
+
+[tool.setuptools]
+packages = ["geofilter_et"]

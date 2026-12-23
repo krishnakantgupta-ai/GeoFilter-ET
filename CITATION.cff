@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GeoFilter-ET: acquisition-geometry-aware analysis and filtering of cryo-electron tomograms"
+version: 2.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/krishnakantgupta-ai/GeoFilter-ET"
+authors:
+  - family-names: Elumalai
+    given-names: Elakkiya
+    affiliation: "National Centre for Cell Science (NCCS), Pune, India"
+  - family-names: Gupta
+    given-names: Krishna Kant
+    affiliation: "Rajiv Gandhi Institute of Information Technology and Biotechnology, Bharati Vidyapeeth University, Pune, India"
+    orcid: "https://orcid.org/0000-0002-4703-6452"
+keywords:
+  - cryo-electron tomography
+  - weighted back-projection
+  - missing wedge
+  - Fourier shell correlation
+  - Wiener deconvolution
+  - template matching
